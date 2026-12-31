@@ -28,7 +28,7 @@ Windows 系统托盘小工具：实时查看键盘、鼠标和蓝牙耳机的电
 
 ## 使用
 
-1. 从 [Releases](../../releases) 下载 `PeripheralBattery-v1.0.0.zip` 并解压。
+1. [直接下载最新版压缩包](https://github.com/XMLRXXX/peripheral-battery/releases/latest/download/PeripheralBattery-v1.0.0.zip)（或前往 [Releases 页面](https://github.com/XMLRXXX/peripheral-battery/releases/latest) 下载独立 exe / 图标），下载后解压并用 [SHA256SUMS.txt](https://github.com/XMLRXXX/peripheral-battery/releases/latest/download/SHA256SUMS.txt) 校验完整性。
 2. 双击 `外设电量.exe` 运行，程序只出现在系统托盘。
 3. 左键单击托盘图标打开面板；右键菜单可立即刷新、切换刷新间隔、开关开机自启动或退出。
 4. Windows 11 首次使用：点击任务栏右下角 `^`，把托盘图标拖到任务栏上固定显示。
@@ -68,6 +68,11 @@ peripheral-battery/
 - 键鼠电量通过厂商 HID 报文读取，仅针对上述已验证型号；其他型号可能需要自行适配报文格式。
 - 耳机电量依赖 Windows 蓝牙 HFP 电量属性，需要系统已正确配对并连接耳机。
 - 本项目与 ATK、MAD、EDIFIER 等品牌无关联，相关名称仅用于说明兼容设备。
+
+## 免责声明
+
+- 本工具仅为本机硬件状态读取与展示工具，电量数值依赖设备上报，仅供参考。
+- 本项目与 ATK、MAD、EDIFIER 等品牌无关联，相关名称仅用于说明兼容设备；商标与品牌权利归各自所有者所有。
 
 ## License
 
